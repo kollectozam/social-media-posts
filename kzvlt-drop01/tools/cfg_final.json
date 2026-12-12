@@ -1,0 +1,162 @@
+{
+ "duration": 31.0,
+ "caption_y": 1560,
+ "highlight": [
+  "sixteen",
+  "guaranteed",
+  "hit.",
+  "hit!",
+  "kzvlt",
+  "ex",
+  "rr",
+  "real",
+  "ten",
+  "only",
+  "k",
+  "z",
+  "v",
+  "l",
+  "t"
+ ],
+ "captions": [
+  {
+   "text": "Only sixteen packs left... and every single one has a guaranteed hit.",
+   "start": 0.25,
+   "dur": 4.2
+  },
+  {
+   "text": "This is KZVLT Drop 01, by Kollectozam.",
+   "start": 4.75,
+   "dur": 3.8
+  },
+  {
+   "text": "Inside every pack: one EX or RR card, plus one guaranteed hit.",
+   "start": 8.8,
+   "dur": 5.35
+  },
+  {
+   "text": "Sekali rip, confirm hit!",
+   "start": 14.35,
+   "dur": 2.1
+  },
+  {
+   "text": "Rip your pack digitally, then take home the real cards.",
+   "start": 16.7,
+   "dur": 3.0
+  },
+  {
+   "text": "Just ten Brunei dollars a pack. Twenty-four were made. Only sixteen are left.",
+   "start": 19.95,
+   "dur": 5.5
+  },
+  {
+   "text": "Grab yours now at KZVLT.com, before they're gone.",
+   "start": 25.75,
+   "dur": 4.0
+  }
+ ],
+ "scenes": [
+  {
+   "name": "hook",
+   "start": 0,
+   "end": 4.6,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_hook.mp4",
+    "z0": 1.0,
+    "z1": 1.12,
+    "ay": 0.55,
+    "punch": 0.25,
+    "ease": true
+   }
+  },
+  {
+   "name": "brand",
+   "start": 4.6,
+   "end": 8.7,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_brand.mp4",
+    "z0": 1.05,
+    "z1": 1.0,
+    "ay": 0.6
+   }
+  },
+  {
+   "name": "inside",
+   "start": 8.7,
+   "end": 14.3,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_inside.mp4",
+    "z0": 1.0,
+    "z1": 1.35,
+    "ax": 0.5,
+    "ay": 0.72
+   }
+  },
+  {
+   "name": "tag",
+   "start": 14.3,
+   "end": 16.6,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_tag.mp4",
+    "z0": 1.3,
+    "z1": 1.12,
+    "ay": 0.6,
+    "punch": 0.3,
+    "ease": true
+   }
+  },
+  {
+   "name": "rip",
+   "start": 16.6,
+   "end": 19.8,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_rip.mp4",
+    "z0": 1.0,
+    "z1": 1.1,
+    "ay": 0.6
+   }
+  },
+  {
+   "name": "price",
+   "start": 19.8,
+   "end": 25.6,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_price.mp4",
+    "z0": 1.0,
+    "z1": 1.08,
+    "ay": 0.5,
+    "dim": 0.6
+   }
+  },
+  {
+   "name": "cta",
+   "start": 25.6,
+   "end": 31.0,
+   "bg": {
+    "type": "video",
+    "path": "clips/scene_cta.mp4",
+    "z0": 1.15,
+    "z1": 1.15,
+    "ay": 0.5,
+    "blur": 14,
+    "dim": 0.35
+   }
+  }
+ ],
+ "sold_idx": [
+  6,
+  7,
+  8,
+  10,
+  14,
+  17,
+  18,
+  22
+ ]
+}

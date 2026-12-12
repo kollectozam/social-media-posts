@@ -123,7 +123,7 @@ def S_price(fr,lt):
     if lt>1.2:
         # 24 slot grid, 8 sold
         gx,gy=6,4; cw,ch=118,150; ox=540-(gx*cw+(gx-1)*16)/2; oy=420
-        sold=[6,7,8,10,14,17,20,22]
+        sold=CFG.get("sold_idx",[6,7,8,10,14,17,18,22])
         cnt=0
         for i in range(24):
             ap=eb((lt-1.2-i*0.025)/0.25)
@@ -181,6 +181,13 @@ for f in range(int(DUR*FPS)):
     if bgs['type']=='video':
         if sc['name'] not in vids: vids[sc['name']]=VideoBG(os.path.join(ROOT,bgs['path']))
         fr=vids[sc['name']].next()
+        z=bgs.get('z0',1.0)+(bgs.get('z1',1.0)-bgs.get('z0',1.0))*eo(lt/d) if bgs.get('ease') else bgs.get('z0',1.0)+(bgs.get('z1',1.0)-bgs.get('z0',1.0))*(lt/d)
+        if lt<0.25 and bgs.get('punch'): z*=1+bgs['punch']*(1-eo(lt/0.25))
+        if z!=1.0:
+            ax,ay=bgs.get('ax',0.5),bgs.get('ay',0.5); cw,chh=W/z,H/z; x0=(W-cw)*ax; y0=(H-chh)*ay
+            fr=fr.crop((int(x0),int(y0),int(x0+cw),int(y0+chh))).resize((W,H),Image.BICUBIC)
+        if bgs.get('blur'): fr=fr.filter(ImageFilter.GaussianBlur(bgs['blur']))
+        if bgs.get('dim'): fr.alpha_composite(Image.new('RGBA',(W,H),(7,6,10,int(255*bgs['dim']))))
     else: fr=still_bg(bgs,lt,d)
     fr.alpha_composite(grad())
     # transition flash/zoom-in from previous scene
